@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		RvC8TRiWPughk+SzJJpUNG6vE8s=
+		Ehg7cHNHt64ng28JfmZAMld6xhQ=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		A1SnUym4+GXIr0D6CwfLCET1D0o=
+		uJrBqkD3LDkSWArewVPcRYWi+o0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -98,7 +98,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VHRZMRWaV9ECiWzhiUEAQfs8UFGvShR5YgvDHLQDXak=
+			itf9j0vhE6ITQV/4A4/jIarn3zIcsDO5vT3cx0TfIXk=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uudaB1T10QAMAwB5U8vka6clYmtGMu5gMpDpLhyUa/M=
+			KZxjdLWTMwEP4kNxOUs6KRg/kl92TpeMadMriMjsETY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
