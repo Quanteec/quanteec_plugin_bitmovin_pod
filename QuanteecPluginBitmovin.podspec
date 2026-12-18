@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "QuanteecPluginBitmovin"
-  spec.version      = "0.0.5"
+  spec.version      = "1.1.2"
   spec.summary      = "QuanteecPluginBitmovin."
 
   spec.homepage     = "http://google.com"

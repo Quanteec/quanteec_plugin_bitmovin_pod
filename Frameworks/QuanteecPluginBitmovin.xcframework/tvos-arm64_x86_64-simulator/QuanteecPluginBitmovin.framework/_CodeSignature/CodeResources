@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		fkfqhLX2SrFutTF7hPgkrcFsNyo=
+		Z2OKvKqNALsMVGWIujEIxFksz+4=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		J0ibIAc41SAopVMM+zpPzIBytko=
+		iKNWscvNAtG41LLuki5RQCOSu/8=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		DaLKh50xMkeNChlBu6AWPJvZMk4=
+		KnjEm32nZ93185sXKqnMZl/yVV0=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		+CAoiy9kEn9K0/w4Ojkr928v+8g=
+		F6zgjw+OEwishimG9lUiTWUP+oM=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		DaLKh50xMkeNChlBu6AWPJvZMk4=
+		KnjEm32nZ93185sXKqnMZl/yVV0=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		EAI4W3WAkGV5tze70AbXupzwyPA=
+		MmTfoyQDTEx2w6Ncpxh/d7onyos=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		J0ibIAc41SAopVMM+zpPzIBytko=
+		iKNWscvNAtG41LLuki5RQCOSu/8=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		/ztqoMNfhHbhww99pbPJ7cvcTLo=
+		e4kg1O0KWiUq5J82qPh3lCrJEC4=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		/XFp0U89mKNHCeo8vFI7UMXQf8Y=
+		OKJRRGFoWnoaZm8fxHsoXK/ddFQ=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		/ztqoMNfhHbhww99pbPJ7cvcTLo=
+		e4kg1O0KWiUq5J82qPh3lCrJEC4=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		+QDa7jfxJS3TcGtHD9CbBEtvnJc=
+		+Y38j+GeS63LcpwFCi6TJBzi/Js=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,70 +70,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VyufpWhVwlJP/6xHP1aRoHFXptZYor6FP7WpmQki2eE=
+			BMMfxbK9ch4FqZ7jV5tj6Li8+BJ9qhaxGKVbGHDdbMA=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uELUnB/2N8KuJKWdox0HdbO1D5hrqH+NJ51SCXNgOy4=
+			yx7BG4+7/L52kkbMvExQ4wiPmNjnanQvwHqSAT6rp2c=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7M+SNsEypEYo2yk5J20rzv7YCuyMHMLdYGbS509WF6I=
+			ofelubMnu8QpXgFSRBcTgM17RL21edLQIYA3SWkprB0=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uELUnB/2N8KuJKWdox0HdbO1D5hrqH+NJ51SCXNgOy4=
+			yx7BG4+7/L52kkbMvExQ4wiPmNjnanQvwHqSAT6rp2c=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2I7ZiFOsnPEUDSwd33nUvaIpwKxVyRzFI2HV1P370MY=
+			77QH3VFAhAoyshog5TMEQT7OH68V+GFCDPeuuddsgwU=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VyufpWhVwlJP/6xHP1aRoHFXptZYor6FP7WpmQki2eE=
+			BMMfxbK9ch4FqZ7jV5tj6Li8+BJ9qhaxGKVbGHDdbMA=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S44rJYmKU/NcD1EyFpZJAchZHVlH3jDUHntBWFBaHfM=
+			qLGoNxYXC5Nv7CoHaBH1GDvaaG7Hqghz4GCh+7yxtCg=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x+BEKcArf3vTCnK4oulMl2luFy7iEnDSq0SPBrGxiss=
+			LSVdRS5h/8ixk7H3habWGTuAfW4IJeRwOqC7fkWyc08=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S44rJYmKU/NcD1EyFpZJAchZHVlH3jDUHntBWFBaHfM=
+			qLGoNxYXC5Nv7CoHaBH1GDvaaG7Hqghz4GCh+7yxtCg=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AI4Tes7/lFymks/Nx3+d1KfjrVQfK/b9Fvt1XndoYrM=
+			utEqCrAUqblqJcC/tDtnwDdSIGfV6xU9bHdz9oIRNZk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

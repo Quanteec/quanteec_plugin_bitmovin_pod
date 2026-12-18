@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		yeVB/I+H83jnBoUurkt3gMa9cy4=
+		R0mcUnU5hM3Np2A0Y6HVwHkuX14=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		J0ibIAc41SAopVMM+zpPzIBytko=
+		iKNWscvNAtG41LLuki5RQCOSu/8=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		hNbrtnPxfPN/Ck2Mt8Y9QHImB5M=
+		Qs7p5Zbsve61YTw6120abHny5i8=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		tJRjb2EWyuG/4Z239MMUHSG/xhk=
+		MkFY/hTli25dK2twWkho7zfu/Ts=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		hNbrtnPxfPN/Ck2Mt8Y9QHImB5M=
+		Qs7p5Zbsve61YTw6120abHny5i8=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		74T+Bl11+czPsQ6mDgplnYtSyn0=
+		V6UfjXGSP5C/ySNUeYv1R11nVog=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		J0ibIAc41SAopVMM+zpPzIBytko=
+		iKNWscvNAtG41LLuki5RQCOSu/8=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		l0BmdQtQv6OmIFkD/XDJtxxg6I8=
+		K3pdl50p4/pTcxcXRmSWhDKHLXo=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		QW9qU5aLmG/Cax+TCC2PwFJvwwg=
+		0D8BNwvRQzZXU1YShR6E0zU7WgM=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		l0BmdQtQv6OmIFkD/XDJtxxg6I8=
+		K3pdl50p4/pTcxcXRmSWhDKHLXo=
 		</data>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Ple6AIagYRaLhwixTFoHOLk+UP8=
+		Xqk41Z7BnWMtna0zEAOEcQ1c5iA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,70 +70,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VyufpWhVwlJP/6xHP1aRoHFXptZYor6FP7WpmQki2eE=
+			BMMfxbK9ch4FqZ7jV5tj6Li8+BJ9qhaxGKVbGHDdbMA=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8k/VQr2w2Y4FD1RfBhhbznb12zBDd4sTMKMUR7EAUrY=
+			qDJsgZpM9Sk4rUaoGGpsaoFDmTnIStQX6/x6yi9YKv0=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fKVTST8ZP7GchnMq4BzjHFNg/LBPt3YtyatPxWhPfkw=
+			b2CBg5VSRJD2d980y6X7HtTLkVBUGcc+h8r38nBA8tY=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8k/VQr2w2Y4FD1RfBhhbznb12zBDd4sTMKMUR7EAUrY=
+			qDJsgZpM9Sk4rUaoGGpsaoFDmTnIStQX6/x6yi9YKv0=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2C/6Vv+svOEisHDSS/sXe/DxZe988XYu+w9wn4M9Ngw=
+			ZulvHTh7lpow6f2E4Ac2O5Vq3s9UWnAg2EU9lV7NmZ4=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VyufpWhVwlJP/6xHP1aRoHFXptZYor6FP7WpmQki2eE=
+			BMMfxbK9ch4FqZ7jV5tj6Li8+BJ9qhaxGKVbGHDdbMA=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			leef2Nbocn4nO0xfUxs9YjMcS3UOGBQGJdITVK26XTk=
+			Cl5fGhhp/FGtTytpBPgvmc4iPxGSr09YNnY2BxLun3Y=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oleD/N4vEgNRxUpnaAe5gvC2saWMy0zhrv1VaGo+Wkw=
+			qGT/WnoIOWbqteByX4d67Q8HARJuqh+Hp0gtXAGgUA8=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			leef2Nbocn4nO0xfUxs9YjMcS3UOGBQGJdITVK26XTk=
+			Cl5fGhhp/FGtTytpBPgvmc4iPxGSr09YNnY2BxLun3Y=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginBitmovin.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WkYDbRBaYEJ4BFzhzqhs5wVPgjpuj77UxuxudQnqtzQ=
+			90jriDoME8bDZR5qZHDM46MaAI0TSt/jvxdaDMtm+LA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
