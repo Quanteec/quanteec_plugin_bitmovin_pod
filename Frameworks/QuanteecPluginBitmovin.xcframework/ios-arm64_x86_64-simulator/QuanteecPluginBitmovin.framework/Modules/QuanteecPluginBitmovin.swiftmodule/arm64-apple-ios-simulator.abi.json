@@ -573,6 +573,7 @@
         "moduleName": "QuanteecPluginBitmovin",
         "declAttributes": [
           "AccessControl",
+          "RawDocComment",
           "ObjC"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -586,6 +587,20 @@
             "printedName": "PlayerListener",
             "usr": "c:@M@BitmovinPlayerCore@objc(pl)BMPPlayerListener",
             "mangledName": "$s18BitmovinPlayerCore0B8ListenerP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
