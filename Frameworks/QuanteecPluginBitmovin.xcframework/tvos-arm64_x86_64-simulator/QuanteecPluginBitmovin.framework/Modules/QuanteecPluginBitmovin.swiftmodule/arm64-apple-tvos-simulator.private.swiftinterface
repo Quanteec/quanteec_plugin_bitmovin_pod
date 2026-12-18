@@ -11,7 +11,7 @@ import Swift
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
-@objc public class QuanteecPlugin : ObjectiveC::NSObject, BitmovinPlayerCore::PlayerListener {
+@objc public class QuanteecPlugin : ObjectiveC::NSObject, BitmovinPlayerCore::PlayerListener, @unchecked Swift::Sendable {
   public init(player: any BitmovinPlayerCore::Player)
   @objc deinit
   @objc nonisolated public func onEvent(_ event: any BitmovinPlayerCore::Event, player: any BitmovinPlayerCore::Player)
